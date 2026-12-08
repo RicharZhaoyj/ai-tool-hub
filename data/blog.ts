@@ -2,6 +2,25 @@ import { BlogPost } from '@/lib/types';
 
 export const blogPosts: BlogPost[] = [
   {
+    "id": "b-claude-code-handoff",
+    "slug": "claude-code-project-handoff",
+    "title": "Claude Code 用不了，手上的项目怎么继续？",
+    "summary": "用一份交接卡和一道小任务，验证备用 AI 编程工具能否接手现有项目。附可复制指令与验收清单，不需要重做项目。",
+    "content": "<p>如果原来的 AI 编程工具暂时用不了，先保住项目进度，不急着换订阅。把交接写进项目，再用一道小任务判断备用工具能不能继续做。</p>\n<h2>第一步：写一张四行交接卡</h2><ol><li><strong>现在做到哪：</strong>写明当前分支、能运行的部分和还没解决的问题。</li><li><strong>什么不能动：</strong>生产配置、支付流程和密钥不在本次范围内。</li><li><strong>下一步只做什么：</strong>写一个能单独验收的小改动。</li><li><strong>怎么确认改对：</strong>列出要检查的页面、需要运行的测试和不能变的行为。</li></ol>\n<h2>第二步：用同一份副本、同一道题</h2><p>例如，有个页面把免费模板的按钮写成了「购买」。让候选工具先找出负责显示按钮的代码，再只改免费项，保持原有查看或复制动作不变，也不要改变付费入口。最后检查差异和测试结果。</p>\n<p>候选可以从 <a href=\"https://learn.chatgpt.com/docs/codex/cli\">Codex CLI 官方文档</a>和 <a href=\"https://github.com/QwenLM/qwen-code\">Qwen Code 官方项目</a>开始。请先确认账号、地区、实际选用的模型服务和收费方式。本文提供验证流程，不是两款工具的实测排名，也不代表任何服务在所有地区都可用。若原问题是地区限制，请查 <a href=\"https://www.anthropic.com/legal/supported-regions\">Anthropic 的官方政策</a>，不要把可以付费当成可以长期使用。</p>\n<h2>可复制给备用工具的指令</h2><pre>先只读：告诉我项目入口、免费和付费按钮的代码位置，以及测试命令。\n等我确认后，只在测试分支修改免费按钮的文字，不改变原动作。\n不要读取密钥、修改支付或部署设置，也不要推送。\n跑完测试后，列出改了什么、实际通过什么、还有什么没验证。</pre>\n<h2>第三步：看结果，再决定要不要换</h2><ul><li>能不能讲清项目目前做到哪里？</li><li>是否只改了该改的地方，免费按钮和付费入口是否分别正常？</li><li>测试是真通过，还是没跑？你花了多久复核？</li></ul><p>过不了关，就先别让它接手真实项目。通过一次小任务也不代表能接管生产。真正可迁移的，是你留下的项目说明、代码和验收标准。</p>\n<h2>分享账号</h2><p><a href=\"https://x.com/passerbyRichard\">X：@passerbyRichard</a> · <a href=\"https://www.tiktok.com/@passerby.richard\">TikTok：@passerby.richard</a> · <a href=\"https://www.youtube.com/@passerbyRichard\">YouTube：行色路人 Passerby</a></p>",
+    "tags": [
+      "AI 编程",
+      "项目交接",
+      "Claude Code",
+      "Codex",
+      "Qwen Code"
+    ],
+    "author": "AI Tool Hub",
+    "publishedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "readingTime": 4,
+    "featured": true
+  },
+  {
     id: 'b1',
     slug: 'claude-opus-4-8-sonnet-4-8-released',
     title: 'Claude Opus 4.8 + Sonnet 4.8 同周发布：Anthropic 的六月攻势',

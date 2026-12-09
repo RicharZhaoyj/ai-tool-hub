@@ -57,6 +57,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="zh-CN" className="scroll-smooth">
+      <head>
+        <meta name="impact-site-verification" {...{ value: '7e2da72b-2408-4b88-b600-dcc0bcbae08a' }} />
+      </head>
       <body className="antialiased bg-gray-50 dark:bg-gray-950 text-gray-900 min-h-screen flex flex-col">
         <Header />
         <main className="flex-1">{children}</main>

@@ -134,6 +134,21 @@ export default async function ToolDetailPage({ params }: ToolPageProps) {
 
             {/* CTA */}
             <AffiliateLink tool={tool} />
+            {tool.slug === 'gamma' && (
+              <div className="mt-4 rounded-xl border border-violet-200 dark:border-violet-800 p-4">
+                <p className="mb-2 text-sm text-gray-700 dark:text-gray-200">
+                  联盟披露：本站是 Gamma 联盟合作伙伴。通过下方链接购买符合条件的订阅，本站可能获得佣金。
+                </p>
+                <a
+                  href="https://try.gamma.app/q8qlz0bzw3dw"
+                  target="_blank"
+                  rel="sponsored nofollow noopener noreferrer"
+                  className="inline-flex min-h-11 items-center rounded-lg bg-violet-700 px-4 py-2 text-sm font-semibold text-white hover:bg-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600"
+                >
+                  前往 Gamma（联盟推广链接）
+                </a>
+              </div>
+            )}
             {hasAffiliate && (
               <div className="mt-2 flex justify-center">
                 <AffiliateDisclosure variant="inline" />

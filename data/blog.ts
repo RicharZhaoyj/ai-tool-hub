@@ -2,6 +2,24 @@ import { BlogPost } from '@/lib/types';
 
 export const blogPosts: BlogPost[] = [
   {
+    "id": "b-gamma-free-pptx-export-test",
+    "slug": "gamma-free-pptx-export-test",
+    "title": "Gamma 免费版导出 PPT 实测：能改字、改表格、换图吗？",
+    "summary": "用三页中文周报跑一遍 Gamma 免费版。导出 PPTX 后实测修改标题、表格单元格和封面图片，并说明免费版标记与版式核对的限制。",
+    "content": "<p>AI 做完的 PPT，看起来不错，交给同事之后还能不能改？我们用 Gamma 免费版做了一份三页中文周报，导出为 PowerPoint（PPTX）。结论：<strong>这份样稿的标题、表格和图片都能单独改</strong>，不是把整页压成一张图。免费导出的文件带 Gamma 品牌标记。</p>\n<h2>怎么测：三页中文周报</h2>\n<p>在免费工作区生成三页：封面放独立插图，第二页写周报交付流程，第三页放两列验收清单。成稿后，进入「分享 → 导出 → PowerPoint」，保留「可编辑表格」选项，下载 PPTX。全过程没有升级或购买。</p>\n<h2>导出后，三处改动都保存下来了</h2>\n<ul>\n<li><strong>改标题：</strong>给「三步做完周报」加上「｜已编辑」，其他文字没有跟着变。</li>\n<li><strong>改表格：</strong>把「B」那一行的状态从「通过」改成「复核通过」，不用重画整张表。</li>\n<li><strong>换封面图：</strong>用另一张图替换原来的独立图片，标题仍然是文字。</li>\n</ul>\n<p>修改的是导出的 PPTX 文件，不是 Gamma 网页里的原稿。用文件编辑工具修改并保存后，重新读取 PPTX，三处改动都保留了。<strong>这是对文件可编辑性的验证</strong>；没有在 Windows 版 PowerPoint 里逐页比对字体、换行、图片裁切或间距。</p>\n<h2>免费版够不够用？</h2>\n<p>如果只是把可编辑初稿交给同事，这次样稿验证了最基本的交付要求，不用为了导出先付费。如果要交给客户，先用对方实际使用的 Office 打开，检查中文字体、换行和图片，再保存、重开一次。如果交付要求不能出现 Gamma 标记，再考虑是否需要付费。这个小测试不代表所有模板和复杂版式都一样。</p>\n<p class=\"text-sm\">操作参考： <a class=\"underline\" href=\"https://help.gamma.app/en/articles/8022861-what-s-the-easiest-way-to-export-my-gamma\">Gamma 官方导出说明</a>。</p>\n<h2>想自己试一遍</h2>\n<p>用自己的中文内容做三页：一页放标题和图片，一页放流程，一页放表格。导出之后先改一处，再决定是否要订阅。</p>\n<p><strong>联盟披露：</strong>本站是 Gamma 联盟合作伙伴；通过详情页的推广链接购买符合条件的订阅，本站可能获得佣金。详情页也保留了无追踪的官网入口。<br><a class=\"underline font-medium\" href=\"/tool/gamma\">查看 Gamma 工具详情</a></p>",
+    "tags": [
+      "Gamma",
+      "PowerPoint",
+      "AI 工具实测",
+      "办公效率"
+    ],
+    "author": "AI Tool Hub",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "readingTime": 3,
+    "featured": true
+  },
+  {
     "id": "b-claude-code-handoff",
     "slug": "claude-code-project-handoff",
     "title": "Claude Code 用不了，手上的项目怎么继续？",

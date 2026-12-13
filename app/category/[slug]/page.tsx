@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import CategoryNav from '@/components/CategoryNav';
 import ToolGrid from '@/components/ToolGrid';
 import Breadcrumb from '@/components/Breadcrumb';
+import GammaExportTestLink from '@/components/GammaExportTestLink';
 
 interface CategoryPageProps {
   params: Promise<{ slug: string }>;
@@ -70,6 +71,12 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       <div className="mb-8">
         <CategoryNav />
       </div>
+
+      {category.slug === 'productivity' && (
+        <div className="mb-6">
+          <GammaExportTestLink />
+        </div>
+      )}
 
       {/* Tool Count & Sort */}
       <div className="flex items-center justify-between mb-6">

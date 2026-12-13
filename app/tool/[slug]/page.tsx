@@ -9,6 +9,7 @@ import AffiliateDisclosure from '@/components/AffiliateDisclosure';
 import Breadcrumb from '@/components/Breadcrumb';
 import { SoftwareAppJsonLd, BreadcrumbJsonLd } from '@/components/JsonLd';
 import ShareButtons from '@/components/ShareButtons';
+import GammaExportTestLink from '@/components/GammaExportTestLink';
 import { hasValidAffiliateUrl } from '@/lib/affiliate';
 
 interface ToolPageProps {
@@ -152,6 +153,12 @@ export default async function ToolDetailPage({ params }: ToolPageProps) {
             {hasAffiliate && (
               <div className="mt-2 flex justify-center">
                 <AffiliateDisclosure variant="inline" />
+              </div>
+            )}
+
+            {tool.slug === 'gamma' && (
+              <div className="mt-6">
+                <GammaExportTestLink />
               </div>
             )}
 
